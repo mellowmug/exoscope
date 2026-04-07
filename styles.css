@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #0b0f1a;
+  color: white;
+}
+
+nav {
+  background: #121a2b;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  padding: 20px;
+}
+
+input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.card {
+  background: #1f2a44;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.comparison-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
